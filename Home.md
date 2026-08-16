@@ -36,6 +36,12 @@ Which should be like this:
 
 >secondly,
 
+There are two ways to do this: 
+    One, is to use ``binwalk -Me firmware.bin`` to extract ALL the file in the firmware. Which should be faster, but the binwalk will need alot of dependencies ( ``jefferson``, ``sasquatch``, ``squashfs-tool``, etc. ) to avoid extraction errors.
+
+
+    Two, is to use traditional ``dd`` command:
+
 we find the Offset and the byte count for the file: Which is here: (different per firmware file)
 <img width="1269" height="25" alt="image" src="https://github.com/user-attachments/assets/b70ca697-9dd2-4383-9b6b-9f51fdb0517f" />
 
