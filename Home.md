@@ -52,12 +52,7 @@ And we will have the abcxyz.squashfs in our folder.\
 
 >Thirdly,
 
-Mount the file as loop device (or loop drive i dont remember)  
-
-    sudo mkdir /mnt/any-name  ##Make folder (as entry) for the file
-    mount -o loop /directory/of/the/squashfs_file.squashfs /mnt/any-name  ## mount the file as loop device and use the `any-name` in the `mnt` dir.
-    ##To unmount
-    sudo unmount /mnt/any-name
+At this part, Just get the ``squashfs-tool`` and ``sasquatch`` to extract the folder.
 
 
 
